@@ -206,7 +206,7 @@ Click [here](CV.pdf) to see the up-to-date version of my CV. (Last updated: Jan.
 
 - **Patch-based Data Management for Dual-copy Buffers in RAID-enabled SSDs**<br>
   **Jun Li**<sup>#</sup>, Zhibing Sha<sup>#</sup>, Zhigang Cai, Francois Trahay, and Jianwei Liao<br>
-  *IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)*, 2020. (ESWEEK-TCAD special issue) <span style="color: #FF0000;">(CCF-A)</span>
+  *IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)*, 2020. (ESWEEK-TCAD special issue) <span style="color: #FF0000;">(CCF-A)</span><br>
   <span style="color: #FF0000;">*CASES 2020 Best Paper Candidate*</span>
 
 ### 2019
