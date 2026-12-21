@@ -45,7 +45,7 @@ Click [here](CV.pdf) to see the up-to-date version of my CV. (Last updated: Jan.
   *IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)*, 2026. <span style="color: #FF0000;">(CCF-A)</span>
 
 - **Shuffler: A Novel Read Reclaim Scheme for Superblock Management in NAND Flash**<br>
-  Jianwei Liao, Zhibing Sha, Yuanbo Li, **Jun Li**<sup>*</sup>, Zhigang Cai, Francois Trahay<br>
+  Jianwei Liao, Zhibing Sha, Yuanbo Li, **Jun Li***, Zhigang Cai, Francois Trahay<br>
   *ACM Transactions on Storage (TOS)*, 2026. <span style="color: #FF0000;">(CCF-A)</span>
 
 - **Prefetching Mapping Table Entries to Speed up Address Translation in DRAM-less SSDs**<br>
@@ -206,7 +206,8 @@ Click [here](CV.pdf) to see the up-to-date version of my CV. (Last updated: Jan.
 
 - **Patch-based Data Management for Dual-copy Buffers in RAID-enabled SSDs**<br>
   **Jun Li**<sup>#</sup>, Zhibing Sha<sup>#</sup>, Zhigang Cai, Francois Trahay, and Jianwei Liao<br>
-  *IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)*, 2020. (ESWEEK-TCAD special issue) <span style="color: #FF0000;">(CCF-A)</span> **CASES 2020 Best Paper Candidate**
+  *IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)*, 2020. (ESWEEK-TCAD special issue) <span style="color: #FF0000;">(CCF-A)</span>
+  <span style="color: #FF0000;">CASES 2020 Best Paper Candidate</span>
 
 ### 2019
 
