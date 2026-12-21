@@ -1,0 +1,13 @@
+.pub-authors {
+  color: #777777;
+}
+
+.pub-authors strong {
+  color: #222222;
+  font-weight: 700;
+}
+
+.pub-ccf-a,
+.pub-award {
+  color: #FF0000;
+}
